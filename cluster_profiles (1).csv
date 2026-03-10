@@ -1,0 +1,5 @@
+cluster,sessions_per_week,avg_session_duration_min,engagement_score,churn_risk_score,days_since_last_login,daily_active_minutes,content_downloads,social_shares,cluster_size,segment_name
+0,7.85,10.18,64.72,0.54,22.09,45.4,2.9,1.98,15894,High Engagement
+1,8.02,29.7,65.03,0.48,21.79,44.72,3.05,2.02,7057,Moderate Engagement
+2,8.25,10.46,64.84,0.22,22.81,44.65,3.0,1.99,13895,Low/At-Risk
+3,7.9,10.7,65.27,0.76,21.3,45.66,3.1,2.03,13154,Occasional Users
